@@ -12,7 +12,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>المفضلة</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
             <span class="text-gray">المفضلة</span>
           </div>
         </div>
@@ -38,7 +38,7 @@ require_once __DIR__ . '/../inc/header.php';
                   </span>
                 </td>
                 <td class="d-block d-md-table-cell favourites__img">
-                  <img src="assets/images/product-1.webp" alt="" />
+                  <img src="<?= BASE_URL ?>assets/images/product-1.webp" alt="" />
                 </td>
                 <td class="d-block d-md-table-cell">
                   <a href=""> Flutter Apprentice </a>
@@ -68,10 +68,10 @@ require_once __DIR__ . '/../inc/footer.php';
 ?>
 
 
-    <script src="assets/js/vendors/all.min.js"></script>
-    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/vendors/jquery-3.7.0.js"></script>
-    <script src="assets/js/vendors/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
   </body>
 </html>

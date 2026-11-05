@@ -6,7 +6,7 @@ require_once __DIR__ . '/../inc/header.php';
       <!-- Product details Start -->
       <section class="section-container my-5 pt-5 d-md-flex gap-5">
         <div class="single-product__img w-100" id="main-img">
-          <img src="assets/images/product-2.webp" alt="">
+          <img src="<?= BASE_URL ?>assets/images/product-2.webp" alt="">
         </div>
         <div class="single-product__details w-100 d-flex flex-column justify-content-between">
           <div>
@@ -37,10 +37,10 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="single-product__categories">
             <p class="mb-0">رمز المنتج: غير محدد</p>
             <div>
-              <span>التصنيفات: </span><a href="shop.php">new</a>, <a href="shop.php">احذية</a>, <a href="shop.php">رجاليه</a>
+              <span>التصنيفات: </span><a href="<?= BASE_URL ?>view/shop.php">new</a>, <a href="<?= BASE_URL ?>view/shop.php">احذية</a>, <a href="<?= BASE_URL ?>view/shop.php">رجاليه</a>
             </div>
             <div>
-              <span>الوسوم: </span><a href="shop.php">pr150</a>, <a href="shop.php">flotrate</a>
+              <span>الوسوم: </span><a href="<?= BASE_URL ?>view/shop.php">pr150</a>, <a href="<?= BASE_URL ?>view/shop.php">flotrate</a>
             </div>
           </div>
         </div>
@@ -97,7 +97,7 @@ require_once __DIR__ . '/../inc/header.php';
                 </h2>
                 <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#question__list">
                   <div class="accordion-body">
-                    نعم، متاح الاستبدال والاسترجاع خلال 7 ايام، برجاء مراجعة <a class="text-danger" href="refund-policy.php">سياسة الاسترجاع والاستبدال</a>.
+                    نعم، متاح الاستبدال والاسترجاع خلال 7 ايام، برجاء مراجعة <a class="text-danger" href="<?= BASE_URL ?>view/refund-policy.php">سياسة الاسترجاع والاستبدال</a>.
                   </div>
                 </div>
               </div>
@@ -113,7 +113,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3 mb-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-1.png" alt="">
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-1.png" alt="">
               </div>
               <div>
                 <h6 class="features__item-title m-0">شحن سريع</h6>
@@ -124,7 +124,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3 mb-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-2.png" alt="">
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-2.png" alt="">
               </div>
               <div>
                 <h6 class="features__item-title m-0">ضمان الجودة</h6>
@@ -135,7 +135,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3 mb-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-3.png" alt="">
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-3.png" alt="">
               </div>
               <div>
                 <h6 class="features__item-title m-0">دعم فني</h6>
@@ -146,7 +146,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3 mb-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-4.png" alt="">
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-4.png" alt="">
               </div>
               <div>
                 <h6 class="features__item-title m-0">استبدال سهل</h6>
@@ -167,9 +167,9 @@ require_once __DIR__ . '/../inc/header.php';
         <div class="row">
           <div class="products__item col-6 col-md-4 col-lg-3 mb-5">
             <div class="product__header mb-3">
-              <a href="single-product.php">
+              <a href="<?= BASE_URL ?>view/single-product.php">
                 <div class="product__img-cont">
-                  <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                  <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
                 </div>
               </a>
               <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -181,7 +181,7 @@ require_once __DIR__ . '/../inc/header.php';
               </div>
             </div>
             <div class="product__title text-center">
-              <a class="text-black text-decoration-none" href="single-product.php">
+              <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
                 Flutter Apprentice
               </a>
             </div>
@@ -210,9 +210,9 @@ require_once __DIR__ . '/../inc/header.php';
         <div class="row">
           <div class="products__item col-6 col-md-4 col-lg-3 mb-5">
             <div class="product__header mb-3">
-              <a href="single-product.php">
+              <a href="<?= BASE_URL ?>view/single-product.php">
                 <div class="product__img-cont">
-                  <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                  <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
                 </div>
               </a>
               <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -224,7 +224,7 @@ require_once __DIR__ . '/../inc/header.php';
               </div>
             </div>
             <div class="product__title text-center">
-              <a class="text-black text-decoration-none" href="single-product.php">
+              <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
                 Flutter Apprentice
               </a>
             </div>
@@ -242,9 +242,9 @@ require_once __DIR__ . '/../inc/header.php';
           </div>
           <div class="products__item col-6 col-md-4 col-lg-3 mb-5">
             <div class="product__header mb-3">
-              <a href="single-product.php">
+              <a href="<?= BASE_URL ?>view/single-product.php">
                 <div class="product__img-cont">
-                  <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                  <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
                 </div>
               </a>
               <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -256,7 +256,7 @@ require_once __DIR__ . '/../inc/header.php';
               </div>
             </div>
             <div class="product__title text-center">
-              <a class="text-black text-decoration-none" href="single-product.php">
+              <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
                 Modern Full-Stack Development
               </a>
             </div>
@@ -274,9 +274,9 @@ require_once __DIR__ . '/../inc/header.php';
           </div>
           <div class="products__item col-6 col-md-4 col-lg-3 mb-5">
             <div class="product__header mb-3">
-              <a href="single-product.php">
+              <a href="<?= BASE_URL ?>view/single-product.php">
                 <div class="product__img-cont">
-                  <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                  <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
                 </div>
               </a>
               <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -288,7 +288,7 @@ require_once __DIR__ . '/../inc/header.php';
               </div>
             </div>
             <div class="product__title text-center">
-              <a class="text-black text-decoration-none" href="single-product.php">
+              <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
                 C# 10 in a Nutshell
               </a>
             </div>
@@ -306,9 +306,9 @@ require_once __DIR__ . '/../inc/header.php';
           </div>
           <div class="products__item col-6 col-md-4 col-lg-3 mb-5">
             <div class="product__header mb-3">
-              <a href="single-product.php">
+              <a href="<?= BASE_URL ?>view/single-product.php">
                 <div class="product__img-cont">
-                  <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                  <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
                 </div>
               </a>
               <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -320,7 +320,7 @@ require_once __DIR__ . '/../inc/header.php';
               </div>
             </div>
             <div class="product__title text-center">
-              <a class="text-black text-decoration-none" href="single-product.php">
+              <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
                 Algorithms عربي
               </a>
             </div>
@@ -349,7 +349,7 @@ require_once __DIR__ . '/../inc/header.php';
         <div class="comments__slider owl-carousel owl-theme">
           <div class="comments__item">
             <div class="comments__icon">
-              <img class="w-100" src="assets/images/quote.png" alt="">
+              <img class="w-100" src="<?= BASE_URL ?>assets/images/quote.png" alt="">
             </div>
             <div class="comments__text mb-3">
               الكتاب جميل جدا
@@ -372,13 +372,13 @@ require_once __DIR__ . '/../inc/footer.php';
 
 
 
-    <!-- <script src="assets/js/vendors/all.min.js"></script> -->
-    <!-- <script src="assets/js/vendors/bootstrap.bundle.min.js"></script> -->
-    <!-- <script src="assets/js/vendors/jquery-3.7.0.js"></script> -->
-    <script src="assets/js/vendors/splide.min.js"></script>
-    <script src="assets/js/vendors/owl.carousel.min.js"></script>
+    <!-- <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script> -->
+    <!-- <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script> -->
+    <!-- <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script> -->
+    <script src="<?= BASE_URL ?>assets/js/vendors/splide.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
     <script src="https://unpkg.com/js-image-zoom@0.7.0/js-image-zoom.js" type="application/javascript"></script>
-    <script src="assets/js/single-product.js"></script>
-    <script src="assets/js/app.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/single-product.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
   </body>
 </html>

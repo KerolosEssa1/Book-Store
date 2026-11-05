@@ -8,13 +8,13 @@ require_once __DIR__ . '/../inc/header.php';
     <section class="section-container hero">
       <div class="owl-carousel hero__carousel owl-theme">
         <div class="hero__item">
-          <img class="hero__img" src="assets/images/carousel-2.png" alt="">
+          <img class="hero__img" src="<?= BASE_URL ?>assets/images/carousel-2.png" alt="">
         </div>
         <div class="hero__item">
-          <img class="hero__img" src="assets/images/carousel-2.png" alt="">
+          <img class="hero__img" src="<?= BASE_URL ?>assets/images/carousel-2.png" alt="">
         </div>
         <div class="hero__item">
-          <img class="hero__img" src="assets/images/carousel-2.png" alt="">
+          <img class="hero__img" src="<?= BASE_URL ?>assets/images/carousel-2.png" alt="">
         </div>
       </div>
     </section>
@@ -49,9 +49,9 @@ require_once __DIR__ . '/../inc/header.php';
       <div class="owl-carousel products__slider owl-theme">
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -63,7 +63,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Flutter Apprentice
             </a>
           </div>
@@ -81,9 +81,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -95,7 +95,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Modern Full-Stack Development
             </a>
           </div>
@@ -113,9 +113,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -127,7 +127,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               C# 10 in a Nutshell
             </a>
           </div>
@@ -145,9 +145,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -159,7 +159,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Algorithms عربي
             </a>
           </div>
@@ -177,9 +177,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-5.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-5.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -191,7 +191,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Head-First Design Patterns
             </a>
           </div>
@@ -209,9 +209,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -223,7 +223,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Flutter Apprentice
             </a>
           </div>
@@ -241,9 +241,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -255,7 +255,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Modern Full-Stack Development
             </a>
           </div>
@@ -273,9 +273,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -287,7 +287,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               C# 10 in a Nutshell
             </a>
           </div>
@@ -305,9 +305,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -319,7 +319,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Algorithms عربي
             </a>
           </div>
@@ -337,9 +337,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-5.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-5.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -351,7 +351,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Head-First Design Patterns
             </a>
           </div>
@@ -376,12 +376,12 @@ require_once __DIR__ . '/../inc/header.php';
       <div class="categories row gx-4">
         <div class="col-md-6 p-2">
           <div class="p-4 border rounded-3">
-            <img class="w-100" src="assets/images/category-1.png" alt="">
+            <img class="w-100" src="<?= BASE_URL ?>assets/images/category-1.png" alt="">
           </div>
         </div>
         <div class="col-md-6 p-2">
           <div class="p-4 border rounded-3">
-            <img class="w-100" src="assets/images/category-2.png" alt="">
+            <img class="w-100" src="<?= BASE_URL ?>assets/images/category-2.png" alt="">
           </div>
         </div>
       </div>
@@ -397,9 +397,9 @@ require_once __DIR__ . '/../inc/header.php';
       <div class="owl-carousel products__slider owl-theme">
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -411,7 +411,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Flutter Apprentice
             </a>
           </div>
@@ -429,9 +429,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -443,7 +443,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Modern Full-Stack Development
             </a>
           </div>
@@ -461,9 +461,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -475,7 +475,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               C# 10 in a Nutshell
             </a>
           </div>
@@ -493,9 +493,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -507,7 +507,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Algorithms عربي
             </a>
           </div>
@@ -525,9 +525,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-5.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-5.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -539,7 +539,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Head-First Design Patterns
             </a>
           </div>
@@ -557,9 +557,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -571,7 +571,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Flutter Apprentice
             </a>
           </div>
@@ -589,9 +589,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -603,7 +603,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Modern Full-Stack Development
             </a>
           </div>
@@ -621,9 +621,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -635,7 +635,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               C# 10 in a Nutshell
             </a>
           </div>
@@ -653,9 +653,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -667,7 +667,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Algorithms عربي
             </a>
           </div>
@@ -685,9 +685,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-5.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-5.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -699,7 +699,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Head-First Design Patterns
             </a>
           </div>
@@ -728,9 +728,9 @@ require_once __DIR__ . '/../inc/header.php';
       <div class="owl-carousel products__slider owl-theme">
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -742,7 +742,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Flutter Apprentice
             </a>
           </div>
@@ -760,9 +760,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -774,7 +774,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Modern Full-Stack Development
             </a>
           </div>
@@ -792,9 +792,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -806,7 +806,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               C# 10 in a Nutshell
             </a>
           </div>
@@ -824,9 +824,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -838,7 +838,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Algorithms عربي
             </a>
           </div>
@@ -856,9 +856,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-5.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-5.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -870,7 +870,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Head-First Design Patterns
             </a>
           </div>
@@ -888,9 +888,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-1.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-1.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -902,7 +902,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Flutter Apprentice
             </a>
           </div>
@@ -920,9 +920,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-2.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-2.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -934,7 +934,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Modern Full-Stack Development
             </a>
           </div>
@@ -952,9 +952,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-3.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-3.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -966,7 +966,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               C# 10 in a Nutshell
             </a>
           </div>
@@ -984,9 +984,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-4.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-4.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -998,7 +998,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Algorithms عربي
             </a>
           </div>
@@ -1016,9 +1016,9 @@ require_once __DIR__ . '/../inc/header.php';
         </div>
         <div class="products__item">
           <div class="product__header mb-3">
-            <a href="single-product.php">
+            <a href="<?= BASE_URL ?>view/single-product.php">
               <div class="product__img-cont">
-                <img class="product__img w-100 h-100 object-fit-cover" src="assets/images/product-5.webp" data-id="white">
+                <img class="product__img w-100 h-100 object-fit-cover" src="<?= BASE_URL ?>assets/images/product-5.webp" data-id="white">
               </div>
             </a>
             <div class="product__sale position-absolute top-0 start-0 m-1 px-2 py-1 rounded-1 text-white">
@@ -1030,7 +1030,7 @@ require_once __DIR__ . '/../inc/header.php';
             </div>
           </div>
           <div class="product__title text-center">
-            <a class="text-black text-decoration-none" href="single-product.php">
+            <a class="text-black text-decoration-none" href="<?= BASE_URL ?>view/single-product.php">
               Head-First Design Patterns
             </a>
           </div>
@@ -1057,12 +1057,12 @@ require_once __DIR__ . '/../inc/footer.php';
 ?>
 
 
-  <script src="assets/js/vendors/all.min.js"></script>
-  <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/vendors/jquery-3.7.0.js"></script>
-  <script src="assets/js/vendors/owl.carousel.min.js"></script>
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script>
+  <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script>
+  <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script>
+  <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
+  <script src="<?= BASE_URL ?>assets/js/main.js"></script>
+  <script src="<?= BASE_URL ?>assets/js/app.js"></script>
 </body>
 
 </html>

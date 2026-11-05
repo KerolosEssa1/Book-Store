@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../config/app.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,12 +6,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
-  <link rel="icon" href="./assets/images/logo.png" type="image/x-icon" />
-  <link rel="stylesheet" href="assets/css/vendors/all.min.css">
-  <link rel="stylesheet" href="assets/css/vendors/bootstrap.rtl.min.css">
-  <link rel="stylesheet" href="assets/css/vendors/owl.carousel.min.css">
-  <link rel="stylesheet" href="assets/css/vendors/owl.theme.default.min.css">
-  <link rel="stylesheet" href="assets/css/main.min.css">
+  <link rel="icon" href="<?= BASE_URL ?>assets/images/logo.png" type="image/x-icon" />
+  <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/vendors/all.min.css">
+  <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/vendors/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/vendors/owl.carousel.min.css">
+  <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/vendors/owl.theme.default.min.css">
+  <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/main.min.css">
 </head>
 
 <body>
@@ -27,7 +28,7 @@
             شحن مجاني للطلبات 💥 عند الشراء ب 699ج او اكثر
           </div>
           <div class="header__branches d-flex gap-2 align-items-center">
-            <a class="text-white text-decoration-none" href="branches.php">
+            <a class="text-white text-decoration-none" href="<?= BASE_URL ?>view/branches.php">
               <i class="fa-solid fa-location-dot"></i>
               فروعنا  
             </a>
@@ -43,8 +44,8 @@
             </button>
           </div>
           <div class="nav__logo">
-            <a href="index.php">
-              <img class="h-100" src="assets/images/logo.png" alt="">
+            <a href="<?= BASE_URL ?>view/index.php">
+              <img class="h-100" src="<?= BASE_URL ?>assets/images/logo.png" alt="">
             </a>
           </div>
           <div class="nav__search w-100">
@@ -61,21 +62,21 @@
                 <i class="fa-solid fa-chevron-down fa-2xs"></i>
               </a>
               <ul class="nav__user-list position-absolute p-0 list-unstyled bg-white">
-                <li class="nav__link nav__user-link"><a href="profile.php">لوحة التحكم</a></li>
-                <li class="nav__link nav__user-link"><a href="orders.php">الطلبات</a></li>
-                <li class="nav__link nav__user-link"><a href="account_details.php">تفاصيل الحساب</a></li>
-                <li class="nav__link nav__user-link"><a href="favourites.php">المفضلة</a></li>
+                <li class="nav__link nav__user-link"><a href="<?= BASE_URL ?>view/profile.php">لوحة التحكم</a></li>
+                <li class="nav__link nav__user-link"><a href="<?= BASE_URL ?>view/orders.php">الطلبات</a></li>
+                <li class="nav__link nav__user-link"><a href="<?= BASE_URL ?>view/account_details.php">تفاصيل الحساب</a></li>
+                <li class="nav__link nav__user-link"><a href="<?= BASE_URL ?>view/favourites.php">المفضلة</a></li>
                 <li class="nav__link nav__user-link"><a href="">تسجيل الخروج</a></li>
               </ul>
             </li> -->
             <li class="nav__link">
-              <a class="d-flex align-items-center gap-2" href="account.php">
+              <a class="d-flex align-items-center gap-2" href="<?= BASE_URL ?>view/account.php">
                 تسجيل الدخول
                 <i class="fa-regular fa-user"></i>
               </a>
             </li>
             <li class="nav__link">
-              <a class="d-flex align-items-center gap-2" href="favourites.php">
+              <a class="d-flex align-items-center gap-2" href="<?= BASE_URL ?>view/favourites.php">
                 المفضلة
                 <div class="position-relative">
                   <i class="fa-regular fa-heart"></i>
@@ -101,7 +102,7 @@
         <div class="nav-mobile fixed-bottom d-block d-lg-none">
           <ul class="nav-mobile__list d-flex justify-content-around gap-2 list-unstyled  m-0 border-top">
             <li class="nav-mobile__link">
-              <a class="d-flex align-items-center flex-column gap-1 text-decoration-none" href="index.php">
+              <a class="d-flex align-items-center flex-column gap-1 text-decoration-none" href="<?= BASE_URL ?>view/index.php">
                 <i class="fa-solid fa-house"></i>
                 الرئيسية
               </a>
@@ -112,13 +113,13 @@
               الاقسام
             </li>
             <li class="nav-mobile__link d-flex align-items-center flex-column gap-1">
-              <a class="d-flex align-items-center flex-column gap-1 text-decoration-none" href="profile.php">
+              <a class="d-flex align-items-center flex-column gap-1 text-decoration-none" href="<?= BASE_URL ?>view/profile.php">
                 <i class="fa-regular fa-user"></i>
                 حسابي 
               </a>
             </li>
             <li class="nav-mobile__link d-flex align-items-center flex-column gap-1">
-              <a class="d-flex align-items-center flex-column gap-1 text-decoration-none" href="favourites.php">
+              <a class="d-flex align-items-center flex-column gap-1 text-decoration-none" href="<?= BASE_URL ?>view/favourites.php">
                 <i class="fa-regular fa-heart"></i>
                 المفضلة 
               </a>
@@ -143,12 +144,12 @@
         </div>
         <div class="nav__categories-body offcanvas-body pt-0">
           <div class="nav__side-logo mb-2">
-            <img class="w-100" src="assets/images/logo.png" alt="">
+            <img class="w-100" src="<?= BASE_URL ?>assets/images/logo.png" alt="">
           </div>
           <ul class="nav__list list-unstyled">
-            <li class="nav__link nav__side-link"><a href="shop.php" class="py-3">جميع المنتجات</a></li>
-            <li class="nav__link nav__side-link"><a href="shop.php" class="py-3">كتب عربيه</a></li>
-            <li class="nav__link nav__side-link"><a href="shop.php" class="py-3">كتب انجليزية</a></li>
+            <li class="nav__link nav__side-link"><a href="<?= BASE_URL ?>view/shop.php" class="py-3">جميع المنتجات</a></li>
+            <li class="nav__link nav__side-link"><a href="<?= BASE_URL ?>view/shop.php" class="py-3">كتب عربيه</a></li>
+            <li class="nav__link nav__side-link"><a href="<?= BASE_URL ?>view/shop.php" class="py-3">كتب انجليزية</a></li>
           </ul>
         </div>
       </div>
@@ -176,7 +177,7 @@
                   </div>
                 </div>
                 <div class="cart-products__img">
-                  <img class="w-100" src="assets/images/product-1.webp" alt="">
+                  <img class="w-100" src="<?= BASE_URL ?>assets/images/product-1.webp" alt="">
                 </div>
               </li>
             </ul>

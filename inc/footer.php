@@ -1,10 +1,11 @@
+<?php require_once __DIR__ . '/../config/app.php'; ?>
 <!-- Footer Section Start -->
   <footer class="footer text-white">
     <div class="footer__upper">
       <div class="section-container row">
         <div class="col-md-6 col-lg-3 mb-5 mb-lg-0">
           <div class="footer__logo">
-            <img class="w-100" src="assets/images/logo.png" alt="">
+            <img class="w-100" src="<?= BASE_URL ?>assets/images/logo.png" alt="">
           </div>
           <p class="my-3 text-gray">شركتنا هي أكبر شركة متخصصة لبيع الاحذية أونلاين وتوصيلها حتي المنزل.</p>
           <div class="footer__social d-flex gap-3">
@@ -18,12 +19,12 @@
             عن Coding arabic
           </div>
           <div class="footer__list list-unstyled p-0">
-            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="about.php">من نحن</a></li>
-            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="contact.php">تواصل معنا</a></li>
-            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="privacy-policy.php">سياسة الخصوصية</a></li>
-            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="refund-policy.php">سياسة الاستبدال و
+            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="<?= BASE_URL ?>view/about.php">من نحن</a></li>
+            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="<?= BASE_URL ?>view/contact.php">تواصل معنا</a></li>
+            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="<?= BASE_URL ?>view/privacy-policy.php">سياسة الخصوصية</a></li>
+            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="<?= BASE_URL ?>view/refund-policy.php">سياسة الاستبدال و
                 الاسترجاع</a></li>
-            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="track-order.php">تتبع طلبك</a></li>
+            <li><a class="footer__link text-decoration-none d-inline-block text-gray py-1" href="<?= BASE_URL ?>view/track-order.php">تتبع طلبك</a></li>
           </div>
         </div>
         <div class="col-md-6 col-lg-3 px-md-4 mb-5 mb-lg-0">

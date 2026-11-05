@@ -12,7 +12,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>فروعنا</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
             <span class="text-gray">فروعنا</span>
           </div>
         </div>
@@ -112,10 +112,10 @@ require_once __DIR__ . '/../inc/footer.php';
 
 
     <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAR2EbiPFT4E-h-nNgR5J7dBtH815uDmbw"></script>
-    <script src="assets/js/vendors/all.min.js"></script>
-    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/vendors/jquery-3.7.0.js"></script>
-    <script src="assets/js/vendors/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
   </body>
 </html>

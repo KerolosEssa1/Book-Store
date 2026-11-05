@@ -12,7 +12,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>حسابي</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
             <span class="text-gray">حسابي</span>
           </div>
         </div>
@@ -22,22 +22,22 @@ require_once __DIR__ . '/../inc/header.php';
         <div class="profile__right mb-5">
           <div class="profile__user mb-3 d-flex gap-3 align-items-center">
             <div class="profile__user-img rounded-circle overflow-hidden">
-              <img class="w-100" src="assets/images/user.png" alt="" />
+              <img class="w-100" src="<?= BASE_URL ?>assets/images/user.png" alt="" />
             </div>
             <div class="profile__user-name">moamenyt</div>
           </div>
           <ul class="profile__tabs list-unstyled ps-3">
             <li class="profile__tab active">
-              <a class="py-2 px-3 text-black text-decoration-none" href="profile.php">لوحة التحكم</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/profile.php">لوحة التحكم</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="orders.php">الطلبات</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/orders.php">الطلبات</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="account_details.php">تفاصيل الحساب</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/account_details.php">تفاصيل الحساب</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="favourites.php">المفضلة</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/favourites.php">المفضلة</a>
             </li>
             <li class="profile__tab">
               <a class="py-2 px-3 text-black text-decoration-none" href="">تسجيل الخروج</a>
@@ -54,10 +54,10 @@ require_once __DIR__ . '/../inc/header.php';
 
             <p>
               من خلال لوحة تحكم الحساب الخاص بك، يمكنك استعراض
-              <a class="text-danger" href="orders.php">أحدث الطلبات</a>،
+              <a class="text-danger" href="<?= BASE_URL ?>view/orders.php">أحدث الطلبات</a>،
              والفواتير
               الخاصة بك، بالإضافة إلى
-              <a class="text-danger" href="account_details.php">تعديل كلمة المرور وتفاصيل حسابك</a>.
+              <a class="text-danger" href="<?= BASE_URL ?>view/account_details.php">تعديل كلمة المرور وتفاصيل حسابك</a>.
             </p>
           </div>
         </div>
@@ -70,10 +70,10 @@ require_once __DIR__ . '/../inc/footer.php';
 
 
 
-    <script src="assets/js/vendors/all.min.js"></script>
-    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/vendors/jquery-3.7.0.js"></script>
-    <script src="assets/js/vendors/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
   </body>
 </html>

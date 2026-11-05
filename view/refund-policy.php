@@ -12,7 +12,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>سياسة الاستبدال والاسترجاع</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
             <span class="text-gray">سياسة الاستبدال والاسترجاع</span>
           </div>
         </div>
@@ -39,10 +39,10 @@ require_once __DIR__ . '/../inc/footer.php';
 
 
 
-    <script src="assets/js/vendors/all.min.js"></script>
-    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/vendors/jquery-3.7.0.js"></script>
-    <script src="assets/js/vendors/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
   </body>
 </html>

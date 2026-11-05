@@ -12,7 +12,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>من نحن</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
             <span class="text-gray">من نحن</span>
           </div>
         </div>
@@ -20,7 +20,7 @@ require_once __DIR__ . '/../inc/header.php';
 
       <section class="section-container d-flex align-items-center py-4">
         <div class="about__img text-center w-50">
-          <img class="w-100" src="assets/images/logo.png" alt="" />
+          <img class="w-100" src="<?= BASE_URL ?>assets/images/logo.png" alt="" />
         </div>
         <div class="w-50">
           <h4 class="fw-bolder mb-4">من هي شركة Coding arabic</h4>
@@ -64,7 +64,7 @@ require_once __DIR__ . '/../inc/header.php';
           </p>
         </div>
         <div class="about__img text-end w-50">
-          <img class="w-100" src="assets/images/about-2.png" alt="" />
+          <img class="w-100" src="<?= BASE_URL ?>assets/images/about-2.png" alt="" />
         </div>
       </section>
 
@@ -76,7 +76,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-1.png" alt="" />
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-1.png" alt="" />
               </div>
               <div>
                 <h6 class="features__item-title m-0">شحن سريع</h6>
@@ -89,7 +89,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-2.png" alt="" />
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-2.png" alt="" />
               </div>
               <div>
                 <h6 class="features__item-title m-0">ضمان الجودة</h6>
@@ -102,7 +102,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-3.png" alt="" />
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-3.png" alt="" />
               </div>
               <div>
                 <h6 class="features__item-title m-0">دعم فني</h6>
@@ -115,7 +115,7 @@ require_once __DIR__ . '/../inc/header.php';
           <div class="col-md-6 col-lg-3">
             <div class="features__item d-flex align-items-center gap-2">
               <div class="features__img">
-                <img class="w-100" src="assets/images/feature-4.png" alt="" />
+                <img class="w-100" src="<?= BASE_URL ?>assets/images/feature-4.png" alt="" />
               </div>
               <div>
                 <h6 class="features__item-title m-0">استبدال سهل</h6>
@@ -134,10 +134,10 @@ require_once __DIR__ . '/../inc/footer.php';
 ?>
 
 
-    <script src="assets/js/vendors/all.min.js"></script>
-    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/vendors/jquery-3.7.0.js"></script>
-    <script src="assets/js/vendors/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
+    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
   </body>
 </html>
