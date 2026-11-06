@@ -371,14 +371,3 @@ require_once __DIR__ . '/../inc/footer.php';
 ?>
 
 
-
-    <!-- <script src="<?= BASE_URL ?>assets/js/vendors/all.min.js"></script> -->
-    <!-- <script src="<?= BASE_URL ?>assets/js/vendors/bootstrap.bundle.min.js"></script> -->
-    <!-- <script src="<?= BASE_URL ?>assets/js/vendors/jquery-3.7.0.js"></script> -->
-    <script src="<?= BASE_URL ?>assets/js/vendors/splide.min.js"></script>
-    <script src="<?= BASE_URL ?>assets/js/vendors/owl.carousel.min.js"></script>
-    <script src="https://unpkg.com/js-image-zoom@0.7.0/js-image-zoom.js" type="application/javascript"></script>
-    <script src="<?= BASE_URL ?>assets/js/single-product.js"></script>
-    <script src="<?= BASE_URL ?>assets/js/app.js"></script>
-  </body>
-</html>
