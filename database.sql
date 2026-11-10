@@ -6,7 +6,7 @@ CREATE TABLE authors (
   id   INT UNSIGNED NOT NULL AUTO_INCREMENT,
   name VARCHAR(150) NOT NULL,
   PRIMARY KEY (id)
-) 
+);
 
 
 CREATE TABLE categories (
@@ -14,14 +14,14 @@ CREATE TABLE categories (
   name VARCHAR(100) NOT NULL,
   PRIMARY KEY (id),
   UNIQUE KEY uq_categories_name (name)
-) 
+); 
 
 CREATE TABLE languages (
   id   INT UNSIGNED NOT NULL AUTO_INCREMENT,
   name VARCHAR(100) NOT NULL,
   PRIMARY KEY (id),
   UNIQUE KEY uq_languages_name (name)
-)
+);
 
 
 CREATE TABLE books (
@@ -47,7 +47,7 @@ CREATE TABLE books (
   CONSTRAINT fk_books_language
     FOREIGN KEY (language_id) REFERENCES languages (id)
     ON UPDATE CASCADE ON DELETE RESTRICT
-) 
+); 
 
 
 
@@ -64,7 +64,7 @@ CREATE TABLE users (
   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (id),
   UNIQUE KEY uq_users_email (email)
-) 
+); 
 
 
 
@@ -80,7 +80,7 @@ CREATE TABLE orders (
   CONSTRAINT fk_orders_user
     FOREIGN KEY (user_id) REFERENCES users (id)
     ON UPDATE CASCADE ON DELETE RESTRICT
-) 
+); 
 
 
 CREATE TABLE order_items (
@@ -98,5 +98,5 @@ CREATE TABLE order_items (
   CONSTRAINT fk_items_book
     FOREIGN KEY (book_id) REFERENCES books (id)
     ON UPDATE CASCADE ON DELETE RESTRICT
-) 
+); 
 

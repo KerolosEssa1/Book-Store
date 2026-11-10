@@ -1,8 +1,8 @@
 <?php
 
-$db=mysqli_connect("localhost", "root", "", "bookstore", 3306 );
-if (!$db) {
-    die("Connection failed: " . mysqli_connect_error());
+try {
+    $db = new PDO("mysql:host=localhost;dbname=bookstore;charset=utf8mb4", "root", "");
+    $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+} catch (PDOException $e) {
+    die("Connection failed: " . $e->getMessage());
 }
-
-mysqli_set_charset($db, "utf8mb4");
