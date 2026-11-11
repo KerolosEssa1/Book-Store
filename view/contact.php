@@ -1,4 +1,9 @@
 <?php
+if (!defined('APP_ROUTER')) {
+    http_response_code(404);
+    exit('404 - Page Not Found');
+}
+
 require_once __DIR__ . '/../inc/header.php';
 ?>
 
@@ -10,7 +15,7 @@ require_once __DIR__ . '/../inc/header.php';
           <h2>تواصل معنا</h2>
         </div>
         <div class="page-top__breadcrumb">
-          <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
+          <a class="text-gray" href="<?= url('home') ?>">الرئيسية</a> /
           <span class="text-gray">تواصل معنا</span>
         </div>
       </div>
@@ -69,37 +74,38 @@ require_once __DIR__ . '/../inc/header.php';
       <div class="contact__side w-50">
         <h4 class="mb-3">يسعدنا تواصلك معنا في أى وقت</h4>
         <p>إذا كنت تواجه أي مشكلة أو ترغب في إسترجاع أو إستبدال المنتج لا تتردد أبدأ بالتواصل معنا في أي وقت. كل ماعليك هو ملئ النموذج التالي ببيانات صحيحة وسنقوم بمراجعة طلبك في أسرع وقت.</p>
-        <form class="contact__form" action="">
+        <form class="contact__form" action="<?= base_url('index.php?action=contact-send') ?>" method="post">
+          <?= csrf_field() ?>
           <div class="d-flex gap-3 mb-3">
             <div class="w-50">
               <label for="name">الاسم<span class="required">*</span></label>
-              <input class="contact__input" id="name" type="text">
+              <input class="contact__input" id="name" name="name" type="text" required>
             </div>
             <div class="w-50">
               <label for="phone">رقم الهاتف<span class="required">*</span></label>
-              <input class="contact__input" id="phone" type="text">
+              <input class="contact__input" id="phone" name="phone" type="text" required>
             </div>
           </div>
           <div class="mb-3">
             <label for="email">البريد الالكتروني<span class="required">*</span></label>
-            <input class="contact__input" id="email" type="text">
+            <input class="contact__input" id="email" name="email" type="email" required>
           </div>
           <div class="mb-3">
             <label for="reason">سبب التواصل<span class="required">*</span></label>
-            <select class="contact__input" id="reason">
+            <select class="contact__input" id="reason" name="reason" required>
               <option value="">- اضغط هنا لاختيرا السبب -</option>
-              <option value="">استفسار</option>
-              <option value="">استبدال</option>
-              <option value="">استرجاع</option>
-              <option value="">استعجال اوردر</option>
-              <option value="">اخري</option>
+              <option value="استفسار">استفسار</option>
+              <option value="استبدال">استبدال</option>
+              <option value="استرجاع">استرجاع</option>
+              <option value="استعجال اوردر">استعجال اوردر</option>
+              <option value="اخري">اخري</option>
             </select>
           </div>
           <div>
-            <label for="reason">نص الرسالة<span class="required">*</span></label>
-            <textarea class="contact__input" name="" id=""></textarea>
+            <label for="message">نص الرسالة<span class="required">*</span></label>
+            <textarea class="contact__input" name="message" id="message" required></textarea>
           </div>
-          <button class="primary-button w-100 rounded-2">ارسال الطلب</button>
+          <button class="primary-button w-100 rounded-2" type="submit">ارسال الطلب</button>
         </form>
       </div>
       <div class="contact__side w-50 text-center">
@@ -115,6 +121,5 @@ require_once __DIR__ . '/../inc/header.php';
 <?php
 require_once __DIR__ . '/../inc/footer.php';
 ?>
-
 
 

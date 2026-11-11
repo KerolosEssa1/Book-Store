@@ -80,3 +80,12 @@ INSERT INTO order_items (order_id, book_id, price, quantity) VALUES
 (5, 8, 220.00, 1),
 (6, 14, 140.00, 1),
 (6, 13, 170.00, 1);
+
+
+
+UPDATE books
+SET image = 'default-post.png';
+
+
+SELECT id, name, image
+FROM books;

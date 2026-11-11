@@ -31,6 +31,12 @@ class Language
     }
 
 
+    // -------------------- Count Languages --------------------
+    public function countLanguages(): int
+    {
+        return (int) $this->pdo->query('SELECT COUNT(*) FROM languages')->fetchColumn();
+    }
+
     // -------------------- Create language --------------------
     public function createLanguage(string $name): int
     {

@@ -8,8 +8,9 @@ class Author
     public function getAllAuthors(): array
     {
         $statement = $this->pdo->prepare(
-            'SELECT name
-             FROM authors'
+            'SELECT id, name
+             FROM authors
+             ORDER BY name ASC'
         );
         $statement->execute();
 
@@ -17,16 +18,28 @@ class Author
     }
 
     // -------------------- Get Author By Id --------------------
-    public function getAutherById(int $id): ?array
+    public function getAuthorById(int $id): ?array
     {
         $statement = $this->pdo->prepare(
-            'SELECT name
+            'SELECT id, name
              FROM authors
              WHERE id = :id'
         );
         $statement->execute(['id' => $id]);
 
         return $statement->fetch(PDO::FETCH_ASSOC) ?: null;
+    }
+
+    // Backwards-compatible alias for the previous misspelled method.
+    public function getAutherById(int $id): ?array
+    {
+        return $this->getAuthorById($id);
+    }
+
+    // -------------------- Count Authors --------------------
+    public function countAuthors(): int
+    {
+        return (int) $this->pdo->query('SELECT COUNT(*) FROM authors')->fetchColumn();
     }
 
     // -------------------- Create Author--------------------

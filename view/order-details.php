@@ -1,4 +1,23 @@
 <?php
+if (!defined('APP_ROUTER')) {
+    http_response_code(404);
+    exit('404 - Page Not Found');
+}
+
+require_login();
+
+$currentUser = auth_user();
+$orderModel = new Order(db());
+$orderId = (int) query('id', 0);
+$order = $orderModel->getByIdForUser($orderId, (int) $currentUser['id']);
+
+if ($order === null) {
+    flash('error', 'الطلب المطلوب غير موجود.');
+    redirect_to('orders');
+}
+
+$items = $orderModel->getItems($orderId);
+
 require_once __DIR__ . '/../inc/header.php';
 ?>
 
@@ -9,18 +28,20 @@ require_once __DIR__ . '/../inc/header.php';
         <div class="page-top__overlay"></div>
         <div class="position-relative">
           <div class="page-top__title mb-3">
-            <h2>تتبع طلبك</h2>
+            <h2>تفاصيل الطلب</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
-            <span class="text-gray">تتبع طلبك</span>
+            <a class="text-gray" href="<?= url('home') ?>">الرئيسية</a> /
+            <a class="text-gray" href="<?= url('orders') ?>">الطلبات</a> /
+            <span class="text-gray">#<?= (int) $order['id'] ?></span>
           </div>
         </div>
       </div>
 
       <section class="section-container my-5 py-5">
         <p>
-          تم تقديم الطلب #79917 في يوليو 26, 2023 وهو الآن بحالة قيد التنفيذ.
+          تم تقديم الطلب #<?= (int) $order['id'] ?> في <?= e(format_date($order['created_at'])) ?>
+          وهو الآن بحالة <?= e(Order::statusLabel((string) $order['status'])) ?>.
         </p>
 
         <section>
@@ -33,43 +54,28 @@ require_once __DIR__ . '/../inc/header.php';
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td>
-                  <div>
-                    <a href="">كوتش فلات ديزارت -رجالى - الابيض, 42</a> x 1
-                  </div>
-                  <div>
-                    <span class="fw-bold">اللون:</span>
-                    <span>لابيض</span>
-                  </div>
-                  <div>
-                    <span class="fw-bold">المقاس:</span>
-                    <span>42</span>
-                  </div>
-                </td>
-                <td>200.00 جنيه</td>
-              </tr>
-              <tr>
-                <td>
-                  <div><a href="">كوتش كاجوال -رجالى - بنى, 43</a> x 1</div>
-                  <div>
-                    <span class="fw-bold">اللون:</span>
-                    <span>بني</span>
-                  </div>
-                  <div>
-                    <span class="fw-bold">المقاس:</span>
-                    <span>43</span>
-                  </div>
-                </td>
-                <td>150.00 جنيه</td>
-              </tr>
-              <tr>
-                <th>المجموع:</th>
-                <td class="fw-bolder">350.00 جنيه</td>
-              </tr>
+              <?php foreach ($items as $item): ?>
+                <tr>
+                  <td>
+                    <div>
+                      <a href="<?= url('product', ['id' => (int) $item['book_id']]) ?>"><?= e($item['book_name']) ?></a>
+                      x <?= (int) $item['quantity'] ?>
+                    </div>
+                    <div>
+                      <span class="fw-bold">المؤلف:</span>
+                      <span><?= e($item['author_name']) ?></span>
+                    </div>
+                  </td>
+                  <td><?= e(Book::formatPrice($item['subtotal'])) ?></td>
+                </tr>
+              <?php endforeach; ?>
               <tr>
                 <th>الإجمالي:</th>
-                <td class="fw-bold">389.00 جنيه</td>
+                <td class="fw-bold"><?= e(Book::formatPrice($order['total_price'])) ?></td>
+              </tr>
+              <tr>
+                <th>وسيلة الدفع:</th>
+                <td class="fw-bold"><?= e(Order::paymentLabel((string) $order['payment_method'])) ?></td>
               </tr>
             </tbody>
           </table>
@@ -77,11 +83,13 @@ require_once __DIR__ . '/../inc/header.php';
         <section class="mb-5">
           <h2>عنوان الفاتورة</h2>
           <div class="border p-3 rounded-3">
-            <p class="mb-1">محمد محسن</p>
-            <p class="mb-1">43 الاتحاد</p>
-            <p class="mb-1">القاهرة</p>
-            <p class="mb-1">01020288964</p>
-            <p class="mb-1">moamenyt@gmail.com</p>
+            <p class="mb-1"><?= e($order['user_name']) ?></p>
+            <p class="mb-1"><?= e($order['shipping_address']) ?></p>
+            <p class="mb-1"><?= e($order['phone']) ?></p>
+            <p class="mb-1"><?= e($order['user_email']) ?></p>
+            <?php if (!empty($order['notes'])): ?>
+              <p class="mb-1">ملاحظات: <?= e($order['notes']) ?></p>
+            <?php endif; ?>
           </div>
         </section>
       </section>
@@ -90,4 +98,3 @@ require_once __DIR__ . '/../inc/header.php';
 <?php
 require_once __DIR__ . '/../inc/footer.php';
 ?>
-

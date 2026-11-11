@@ -1,5 +1,13 @@
 <?php
+if (!defined('APP_ROUTER')) {
+    http_response_code(404);
+    exit('404 - Page Not Found');
+}
+
 require_once __DIR__ . '/../inc/header.php';
+
+$currentUser = auth_user();
+$orders = (new Order(db()))->getByUser((int) $currentUser['id']);
 ?>
 
 <main>
@@ -12,7 +20,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>حسابي</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= url('home') ?>">الرئيسية</a> /
             <span class="text-gray">حسابي</span>
           </div>
         </div>
@@ -22,42 +30,52 @@ require_once __DIR__ . '/../inc/header.php';
         <div class="profile__right mb-5">
           <div class="profile__user mb-3 d-flex gap-3 align-items-center">
             <div class="profile__user-img rounded-circle overflow-hidden">
-              <img class="w-100" src="<?= BASE_URL ?>assets/images/user.png" alt="" />
+              <img class="w-100" src="<?= base_url('assets/images/user.png') ?>" alt="" />
             </div>
-            <div class="profile__user-name">moamenyt</div>
+            <div class="profile__user-name"><?= e($currentUser['name'] ?? '') ?></div>
           </div>
           <ul class="profile__tabs list-unstyled ps-3">
             <li class="profile__tab active">
-              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/profile.php">لوحة التحكم</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= url('profile') ?>">لوحة التحكم</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/orders.php">الطلبات</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= url('orders') ?>">الطلبات</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/account_details.php">تفاصيل الحساب</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= url('account-details') ?>">تفاصيل الحساب</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="<?= BASE_URL ?>view/favourites.php">المفضلة</a>
+              <a class="py-2 px-3 text-black text-decoration-none" href="<?= url('favourites') ?>">المفضلة</a>
             </li>
             <li class="profile__tab">
-              <a class="py-2 px-3 text-black text-decoration-none" href="">تسجيل الخروج</a>
+              <form action="<?= base_url('index.php?action=logout') ?>" method="post" class="m-0">
+                <?= csrf_field() ?>
+                <button type="submit" class="py-2 px-3 text-black text-decoration-none border-0 bg-transparent">تسجيل الخروج</button>
+              </form>
             </li>
           </ul>
         </div>
         <div class="profile__left mt-4 mt-md-0 w-100">
           <div class="profile__tab-content active">
-            <p class="mb-5">
-              مرحبا <span class="fw-bolder">moamenyt</span> (لست
-              <span class="fw-bolder">moamenyt</span>?
-              <a class="text-danger" href="">تسجيل الخروج</a>)
-            </p>
+            <div class="mb-5">
+              مرحبا <span class="fw-bolder"><?= e($currentUser['name'] ?? '') ?></span> (لست
+              <span class="fw-bolder"><?= e($currentUser['name'] ?? '') ?></span>?
+              <form action="<?= base_url('index.php?action=logout') ?>" method="post" class="d-inline m-0">
+                <?= csrf_field() ?>
+                <button type="submit" class="text-danger border-0 bg-transparent p-0">تسجيل الخروج</button>
+              </form>)
+            </div>
 
             <p>
               من خلال لوحة تحكم الحساب الخاص بك، يمكنك استعراض
-              <a class="text-danger" href="<?= BASE_URL ?>view/orders.php">أحدث الطلبات</a>،
+              <a class="text-danger" href="<?= url('orders') ?>">أحدث الطلبات</a>،
              والفواتير
               الخاصة بك، بالإضافة إلى
-              <a class="text-danger" href="<?= BASE_URL ?>view/account_details.php">تعديل كلمة المرور وتفاصيل حسابك</a>.
+              <a class="text-danger" href="<?= url('account-details') ?>">تعديل كلمة المرور وتفاصيل حسابك</a>.
+            </p>
+
+            <p class="mt-4">
+              عدد طلباتك: <span class="fw-bolder"><?= count($orders) ?></span>
             </p>
           </div>
         </div>
@@ -67,7 +85,3 @@ require_once __DIR__ . '/../inc/header.php';
 <?php
 require_once __DIR__ . '/../inc/footer.php';
 ?>
-
-
-
-   

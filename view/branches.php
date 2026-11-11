@@ -1,4 +1,9 @@
 <?php
+if (!defined('APP_ROUTER')) {
+    http_response_code(404);
+    exit('404 - Page Not Found');
+}
+
 require_once __DIR__ . '/../inc/header.php';
 ?>
 
@@ -12,7 +17,7 @@ require_once __DIR__ . '/../inc/header.php';
             <h2>فروعنا</h2>
           </div>
           <div class="page-top__breadcrumb">
-            <a class="text-gray" href="<?= BASE_URL ?>view/index.php">الرئيسية</a> /
+            <a class="text-gray" href="<?= url('home') ?>">الرئيسية</a> /
             <span class="text-gray">فروعنا</span>
           </div>
         </div>
@@ -109,5 +114,4 @@ require_once __DIR__ . '/../inc/header.php';
 <?php
 require_once __DIR__ . '/../inc/footer.php';
 ?>
-
 

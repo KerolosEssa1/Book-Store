@@ -31,6 +31,12 @@ class Categories
     }
 
 
+    // -------------------- Count Categories --------------------
+    public function countCategories(): int
+    {
+        return (int) $this->pdo->query('SELECT COUNT(*) FROM categories')->fetchColumn();
+    }
+
     // -------------------- Create Category --------------------
     public function createCategory(string $name): int
     {
