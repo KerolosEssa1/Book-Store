@@ -13,21 +13,22 @@ $bestSellerBooks = $bookModel->getBestSellers(10);
 
 <!-- Page Content Start -->
 <main class="pt-4">
-
-  <!-- Hero Section Start -->
-  <section class="section-container hero">
-    <div class="owl-carousel hero__carousel owl-theme">
-      <div class="hero__item">
-        <img class="hero__img" src="<?= base_url('assets/images/carousel-2.png') ?>" alt="عروض الكتب">
+  <!-- Categories Section Start -->
+  <section class="section-container mb-5">
+    <div class="categories row gx-4">
+      <div class="col-md-6 p-2">
+        <a class="d-block p-4 border rounded-3 text-decoration-none" href="<?= url('shop') ?>">
+          <img class="w-100" src="<?= base_url('assets/images/category-1.png') ?>" alt="كتب عربية">
+        </a>
       </div>
-      <div class="hero__item">
-        <img class="hero__img" src="<?= base_url('assets/images/carousel-2.png') ?>" alt="عروض الكتب">
-      </div>
-      <div class="hero__item">
-        <img class="hero__img" src="<?= base_url('assets/images/carousel-2.png') ?>" alt="عروض الكتب">
+      <div class="col-md-6 p-2">
+        <a class="d-block p-4 border rounded-3 text-decoration-none" href="<?= url('shop') ?>">
+          <img class="w-100" src="<?= base_url('assets/images/category-2.png') ?>" alt="كتب إنجليزية">
+        </a>
       </div>
     </div>
   </section>
+
   <!-- Hero Section End -->
 
   <!-- Offer Section Start -->
@@ -51,8 +52,11 @@ $bestSellerBooks = $bookModel->getBestSellers(10);
   </section>
   <!-- Products Section End -->
 
+
+  <!-- Categories Section End -->
+
   <!-- Categories Section Start -->
-  <section class="section-container mb-5">
+  <!-- <section class="section-container mb-5">
     <div class="categories row gx-4">
       <div class="col-md-6 p-2">
         <a class="d-block p-4 border rounded-3 text-decoration-none" href="<?= url('shop') ?>">
@@ -65,7 +69,7 @@ $bestSellerBooks = $bookModel->getBestSellers(10);
         </a>
       </div>
     </div>
-  </section>
+  </section> -->
   <!-- Categories Section End -->
 
   <!-- Best Sales Section Start -->
