@@ -84,7 +84,7 @@ INSERT INTO order_items (order_id, book_id, price, quantity) VALUES
 
 
 UPDATE books
-SET image = 'default-post.png';
+SET image = 'book.jpg' WHERE name = 'PHP for Beginners';
 
 
 SELECT id, name, image
