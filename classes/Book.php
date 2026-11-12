@@ -301,11 +301,11 @@ class Book
         }
 
         $fallbacks = [
-            'assets/images/product-1.jpg',
-            'assets/images/product-2.jpg',
-            'assets/images/product-3.jpg',
-            'assets/images/product-4.jpg',
-            'assets/images/product-5.jpg',
+            'assets/images/product-1.webp',
+            'assets/images/product-2.webp',
+            'assets/images/product-3.webp',
+            'assets/images/product-4.webp',
+            'assets/images/product-5.webp',
         ];
 
         $index = $bookId > 0 ? ($bookId - 1) % count($fallbacks) : 0;

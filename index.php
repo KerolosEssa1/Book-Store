@@ -1,10 +1,17 @@
 <?php
 
+require_once __DIR__ . '/config/app.php';
+
 if (session_status() === PHP_SESSION_NONE) {
+    $storeSecureCookie = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (($_SERVER['SERVER_PORT'] ?? null) === '443');
+
+    session_name('BOOK_STORE_SESSION');
     session_set_cookie_params([
         'lifetime' => 0,
-        'path' => '/',
+        'path' => rtrim(BASE_URL, '/') . '/',
         'httponly' => true,
+        'secure' => $storeSecureCookie,
         'samesite' => 'Lax',
     ]);
     session_start();
@@ -63,17 +70,6 @@ if ($action !== null) {
         'favourite-toggle' => ['FavouriteController', 'toggle'],
         'contact-send' => ['ContactController', 'send'],
         'newsletter-subscribe' => ['ContactController', 'subscribeNewsletter'],
-        'admin-save-book' => ['AdminController', 'saveBook'],
-        'admin-delete-book' => ['AdminController', 'deleteBook'],
-        'admin-save-author' => ['AdminController', 'saveAuthor'],
-        'admin-delete-author' => ['AdminController', 'deleteAuthor'],
-        'admin-save-category' => ['AdminController', 'saveCategory'],
-        'admin-delete-category' => ['AdminController', 'deleteCategory'],
-        'admin-save-language' => ['AdminController', 'saveLanguage'],
-        'admin-delete-language' => ['AdminController', 'deleteLanguage'],
-        'admin-update-order' => ['AdminController', 'updateOrder'],
-        'admin-update-role' => ['AdminController', 'updateRole'],
-        'admin-delete-user' => ['AdminController', 'deleteUser'],
     ];
 
     if (!isset($actions[$action])) {

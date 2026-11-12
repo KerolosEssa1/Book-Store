@@ -89,3 +89,14 @@ SET image = 'book.jpg' WHERE name = 'PHP for Beginners';
 
 SELECT id, name, image
 FROM books;
+
+
+
+INSERT INTO users (name, email, password, address, role)
+VALUES (
+    'Store Admin',
+    'admin@admin.com',
+    '$2y$10$DMkbFVYJBI6rRAoMsGkw6.7YuN/jo/zve48U8Zg55mdYDlZl4d9n.',
+    NULL,
+    'admin'
+);

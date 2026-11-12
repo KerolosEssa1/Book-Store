@@ -143,6 +143,14 @@ class User
         return (int) $this->pdo->query('SELECT COUNT(*) FROM users')->fetchColumn();
     }
 
+    // -------------------- Count Admins --------------------
+    public function countAdmins(): int
+    {
+        return (int) $this->pdo->query(
+            "SELECT COUNT(*) FROM users WHERE role = 'admin'"
+        )->fetchColumn();
+    }
+
     // -------------------- Update Password --------------------
     public function updatePassword(int $id, string $newPassword): bool
     {
